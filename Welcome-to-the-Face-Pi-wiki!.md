@@ -1,4 +1,4 @@
-# Welcome to the face-pi wiki!
+# What is Face-Pi
 Face-Pi is a project to check if the person who enters your home is allowed to do this. If not it will send you a notification with the picture to your phone.
 
 # What do you need
