@@ -1,0 +1,2 @@
+- Set up a Windows 10 client
+- Set up a Raspberry Pi client
