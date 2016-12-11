@@ -9,7 +9,7 @@ Face-Pi is a project to check if the person who enters your home is allowed to d
 # Get Started
 The following guides will show you how to set up everything.
 
-- Set up Microsoft Face Api in Azure
-- Set up your client for taking pictures
+- [Set up Microsoft Face Api in Azure](https://github.com/thomcz/face-pi/wiki/Set-up-microsoft-face-api)
+- [Set up your client for taking pictures](https://github.com/thomcz/face-pi/wiki/Set-up-a-client-for-taking-pictures)
 - [Set up a Notification Hub in Azure](https://github.com/thomcz/face-pi/wiki/Set-up-the-Notification-Hub)
 - [Set up an Android app to get notification](https://github.com/thomcz/face-pi/wiki/Set-up-your-Android-app)
