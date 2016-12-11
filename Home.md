@@ -11,5 +11,5 @@ The following guides will show you how to set up everything.
 
 - Set up Microsoft Face Api in Azure
 - Set up your client for taking pictures
-- Set up a Notification Hub in Azure
-- Set up an Android app to get notification
+- [Set up a Notification Hub in Azure](https://github.com/thomcz/face-pi/wiki/Set-up-the-Notification-Hub)
+- [Set up an Android app to get notification](https://github.com/thomcz/face-pi/wiki/Set-up-your-Android-app)
