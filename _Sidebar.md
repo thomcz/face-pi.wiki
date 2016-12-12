@@ -7,3 +7,6 @@ Get Started
  - [Set up Raspberry Pi client](https://github.com/thomcz/face-pi/wiki/Set-up-a-Raspberry-Pi-to-take-pictures)
 - [Set up a Notification Hub in Azure](https://github.com/thomcz/face-pi/wiki/Set-up-the-Notification-Hub)
 - [Set up an Android app to get notification](https://github.com/thomcz/face-pi/wiki/Set-up-your-Android-app)
+ - [Set up Firebase to send Notification to app](https://github.com/thomcz/face-pi/wiki/Set-up-Firebase)
+ - [Connect Android app, Firebase and Notification Hub](https://github.com/thomcz/face-pi/wiki/Connect-Android-App,-Firebase-and-Notification-Hub)
+ - [First Run](https://github.com/thomcz/face-pi/wiki/First-App-Run)
